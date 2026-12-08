@@ -27,7 +27,7 @@ npx skills add mariotristan/agent-skills --skill repository-badges -y \
 
 A user install writes one copy to `~/.agents/skills/repository-badges/` (read by Copilot, Codex, Cursor and Gemini CLI) and links it from `~/.claude/skills/` for Claude Code. A project install does the same under `.agents/skills/` and `.claude/skills/`, and adds a `skills-lock.json`.
 
-Start a new agent session afterwards. `copilot skill list` and `gemini skills list` show what each CLI discovered. Set `DISABLE_TELEMETRY=1` to opt out of the installer's usage telemetry.
+Start a new agent session afterwards. `copilot skill list` and `gemini skills list` show what each CLI discovered (Gemini CLI loads project-level skills only from a [trusted folder](https://geminicli.com/docs/cli/trusted-folders/)). Set `DISABLE_TELEMETRY=1` to opt out of the installer's usage telemetry.
 
 ## Manual install
 
